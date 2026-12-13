@@ -16,7 +16,7 @@ Desarrollo sistemas de gestión, paneles de datos y apps para personal en la cal
 
 **Plataforma de gestión de obras para una empresa de telecomunicaciones** (código privado): panel de oficina, app móvil instalable para técnicos con fichaje por GPS, asignación de obras, control horario, vacaciones, fichas de trabajadores y clientes con documentación y portal para clientes.
 
-**[Revista Omnes · omnesmag.com](https://www.omnesmag.com)** (proyecto de cliente con Lerox Studio): rediseño completo de la web de una revista con WordPress y Elementor, entorno de validación en staging, optimización de rendimiento y puesta en producción. Próxima etapa: pagos online con Redsys.
+**[Revista Omnes · omnesmag.com](https://www.omnesmag.com)** (proyecto de cliente con Lerox Studio): rediseño completo de la web de una revista con WordPress y Elementor, zona de suscriptores con planes de membresía, revista digital, hemeroteca y guardados, entorno de validación en staging y puesta en producción. Próxima etapa: pagos online con Redsys.
 
 ## 🛠 Tecnologías
 
